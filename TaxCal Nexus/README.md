@@ -37,6 +37,3 @@ Visit [http://localhost:5173](http://localhost:5173) to use the calculator.
 - **Auth**: Register a user "test" / "pass". Login with same creds.
 - **Income limit**: Input 500,000 THB. Result should be 17,500 THB (assuming 0 deductions).
 - **Tax Free**: Input 150,000 THB. Result should be 0 THB.
-
-## Screenshots
-(Add screenshots here after running)
